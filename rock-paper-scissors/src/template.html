@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="x-ua-compatible" content="ie=edge" />
+
+    <title><%= htmlWebpackPlugin.options.title %></title>
+  </head>
+
+  <body>
+    <div id="root">
+      <div class="main-layout">
+        
+        <div class="game-main">
+          <h1 class="ff-8bit">🏆 Rock, Paper, Scissor Premier League 🏆</h1>
+
+          <p class="instructions">Press R for Rock, P for Paper, or S for Scissors<br>
+            The computer will make its move instantly!</p>
+
+          <div class="balloons-container" id="balloons-container"></div>
+
+          <div class="team-selection">
+            <label for="team1-select">Home Team:</label>
+            <select id="team1-select" class="team-select"></select>
+            <span class="vs-text">vs</span>
+            <label for="team2-select">Away Team:</label>
+            <select id="team2-select" class="team-select"></select>
+          </div>
+
+          <button id="start-button" class="start-button">🎮 Start Game</button>
+
+          <div class="game-container">
+
+            <div class="player">
+              <h2 class="player-headline">
+                <span class="nick">You</span>
+                <span class="score" id="score1">0</span>
+              </h2>
+              <div class="player-container">
+                <div id="player-hand" class="player-hand" style="font-size: 80px; padding: 20px;">❓</div>
+                <p id="player-choice" class="choice-label">Press R, P, or S</p>
+              </div>
+            </div>
+
+            <div class="player">
+              <h2 class="player-headline">
+                <span class="nick">Computer</span>
+                <span class="score" id="score2">0</span>
+              </h2>
+              <div class="robot-container">
+                <div id="robot-hand" class="player-hand" style="font-size: 80px; padding: 20px;">❓</div>
+                <p id="robot-choice" class="choice-label">Waiting...</p>
+              </div>
+            </div>
+
+            <div class="messages">
+              <div class="message-emoji" id="message-emoji">😊</div>
+              <div class="message-content">
+                <span id="message" class="message-text message-fadeInOut"></span>
+              </div>
+            </div>
+
+            <div class="football-field">
+              <div class="goal goal-left">🥅</div>
+              <div class="field-track">
+                <div id="football" class="football-ball">⚽</div>
+              </div>
+              <div class="goal goal-right">🥅</div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="match-register">
+          <h2 class="register-title">📋 Match History</h2>
+          <div class="register-list" id="register-list">
+            <p class="no-matches">No matches yet</p>
+          </div>
+          <button id="clear-register" class="clear-btn">Clear History</button>
+        </div>
+
+      </div>
+    </div>
+  </body>
+</html>

@@ -20,7 +20,7 @@ A fun game based on the [Fingerpose gesture detection library](https://github.co
 
 ## Author
 
-- [Andreas Schallwig](https://medium.com/@andreas.schallwig)
+- Abhinav Dubey (abdub44@gmail.com)
 
 ## License
 

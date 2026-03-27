@@ -1,12 +1,27 @@
-# Rock ✊ Paper 🤚 Scissors ✌ Game
+# Football ⚽ Rock Paper Scissors Game
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 
-A fun game based on the [Fingerpose gesture detection library](https://github.com/andypotato/fingerpose). Check out my [in-depth tutorial how to create the gesture recognizer](https://medium.com/@andreas.schallwig/rock-paper-scissors-with-hand-gesture-recognition-841297a7d915)
+## Overview
 
-[Play the online demo here](https://andypotato.github.io/rock-paper-scissors/demo/)
+A fun and interactive football-themed rock-paper-scissors game built with hand gesture detection technology. Challenge the computer in this classic game with a football twist!
 
-![Play a round of Rock, Paper, Scissors](https://raw.githubusercontent.com/andypotato/rock-paper-scissors/master/demo/rock-paper-scissors.gif)
+## About the Game
+
+This game combines the timeless rock-paper-scissors game with football elements, creating an engaging gaming experience. Players compete against the computer by using hand gestures to make their moves. Football is integrated into the game theme, with stadium atmosphere and football-inspired UI elements that make the gameplay more immersive and entertaining.
+
+## How It Works
+
+The game uses hand gesture recognition to detect player moves:
+- **Press 'R'** or show a **Rock gesture** ✊ to play Rock
+- **Press 'P'** or show a **Paper gesture** 🤚 to play Paper
+- **Press 'S'** or show a **Scissors gesture** ✌ to play Scissors
+
+The game captures your hand movements through your camera and recognizes the gesture you're making, then compares it with the computer's random choice to determine the winner. The football-themed interface enhances the competitive spirit of the match.
+
+## Summary
+
+This is an interactive web-based game that merges football entertainment with the classic rock-paper-scissors gameplay. It utilizes MediaPipe hand detection to recognize player gestures in real-time, making it an engaging way to enjoy the game with your hands or keyboard controls.
 
 ## Installation
 
